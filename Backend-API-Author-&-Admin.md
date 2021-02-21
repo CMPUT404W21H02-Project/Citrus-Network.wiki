@@ -13,7 +13,7 @@
 }
 ```
 - response status code:
-* 401 Unauthorized //when token not provided.
-* 200: OK
-* 403: Method not Allowed
+  * 401 Unauthorized //when token not provided.
+  * 200: OK
+  * 403: Method not Allowed
 ***
