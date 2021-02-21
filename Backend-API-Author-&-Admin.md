@@ -16,4 +16,5 @@
   * 401 Unauthorized //when token not provided.
   * 200: OK
   * 403: Method not Allowed
+  * 404: No author matches the given query.
 ***
