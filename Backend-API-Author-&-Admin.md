@@ -1,5 +1,4 @@
 # **Author and Admin**
-***
 #### ``/service/author/{AUTHOR_ID}/``  to retrieve currently logged-in user profile (required authorization)
 - Request method: GET, POST
 - example response:
