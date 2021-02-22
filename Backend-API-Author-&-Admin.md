@@ -17,7 +17,7 @@
   * 403: Method not Allowed
   * 404: No author matches the given query.
 ***
-#### ``/service/author/{AUTHOR_ID}/``  to retrieve currently logged-in user github activities
+#### ``/service/author/{AUTHOR_ID}/github``  to retrieve currently logged-in user github activities
 - Request method: GET
 - example response:
 ```
