@@ -17,3 +17,27 @@
   * 403: Method not Allowed
   * 404: No author matches the given query.
 ***
+#### ``/service/author/{AUTHOR_ID}/``  to retrieve currently logged-in user github activities
+- Request method: GET
+- example response:
+```
+{
+    # event type: push, fork, etc
+    'type':event['type'],
+    # github username
+    'name':name,
+    # event action:
+    'action':action,
+    # ONLY available for event type "ForkEvent"
+    'forked_repo':forked_repo,
+    # the repo where the event happened
+    'repo':repo,
+    # time the event happened
+    'time':time,
+}
+```
+- response status code:
+  * 200: OK
+  * 403: Method Forbidden # needs authorization
+  * 404: User not found 
+***
