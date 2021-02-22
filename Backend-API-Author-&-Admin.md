@@ -36,6 +36,18 @@
     'time':time,
 }
 ```
+- list of ```type```` and associated ```action``` in:
+  * 'WatchEvent': 'starred' 
+  * 'PushEvent': 'pushed to' 
+  * 'CreateEvent': "created" 
+  * 'DeleteEvent':'deleted'
+  * 'ForkEvent':'forked'
+  * 'CommitCommentEvent':'committed comment on'
+  * 'IssueCommentEvent': 'issued comment on'
+  * 'IssueEvent': 'issued event on'
+  * 'PullRequestEvent': 'made a pull request on'
+  * 'PullRequestReviewEvent': 'reviewed a pull request on'
+  * 'ReleaseEvent': 'made a realease on' 
 - response status code:
   * 200: OK
   * 403: Method Forbidden # needs authorization
