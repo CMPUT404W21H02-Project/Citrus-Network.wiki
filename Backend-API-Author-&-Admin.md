@@ -23,17 +23,17 @@
 ```
 {
     # event type: push, fork, etc
-    'type':event['type'],
+    'type':'WatchEvent',
     # github username
-    'name':name,
+    'name':'abc',
     # event action:
-    'action':action,
+    'action':'starred',
     # ONLY available for event type "ForkEvent"
-    'forked_repo':forked_repo,
+    'forked_repo':'sturdy-sniffle',
     # the repo where the event happened
-    'repo':repo,
+    'repo':'funky-squirrel',
     # time the event happened
-    'time':time,
+    'time':"2021-02-21T01:36:24Z",
 }
 ```
 - list of ```type``` and associated ```action``` in:
