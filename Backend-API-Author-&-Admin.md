@@ -36,7 +36,7 @@
     'time':time,
 }
 ```
-- list of ```type```` and associated ```action``` in:
+- list of ```type``` and associated ```action``` in:
   * 'WatchEvent': 'starred' 
   * 'PushEvent': 'pushed to' 
   * 'CreateEvent': "created" 
