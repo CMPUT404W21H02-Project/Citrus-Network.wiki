@@ -14,8 +14,7 @@
 ```
 - response status code:
   * 200: OK
-  * 403: Method not Allowed
-  * 404: No author matches the given query.
+  * 404: Not Found # required user to be logged in
 ***
 #### ``/service/author/{AUTHOR_ID}/github``  to retrieve currently logged-in user github activities
 - Request method: GET
@@ -50,6 +49,5 @@
   * 'ReleaseEvent': 'made a realease on' 
 - response status code:
   * 200: OK
-  * 403: Method Forbidden # needs authorization
-  * 404: User not found 
+  * 404: Not Found # required user to be logged in
 ***
