@@ -8,4 +8,4 @@
 
 [Backend API Comment](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Backend-API-Comment)
 
-[Backend API Friend](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Backend-API-Friend)
+[Backend API Friend & Follower](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Backend-API-Friend)
