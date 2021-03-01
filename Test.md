@@ -1,5 +1,10 @@
 # Test
 
+### Install requirements:
+* ```pip install -r requirements.txt```
+
+### change directory to where has ```manage.py```
+
 ### Initial set up:
 * ```python manage.py makemigrations```
 * ```python manage.py migrate```
