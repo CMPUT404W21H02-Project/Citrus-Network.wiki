@@ -1,13 +1,13 @@
 # Test
 
-## Initial set up:
+### Initial set up:
 * ```python manage.py makemigrations```
 * ```python manage.py migrate```
 
-## Run test at the directory with ```manage.py```:
+### Run test at the directory with ```manage.py```:
 * ```python manage.py test```
 
-## Run coverage test at the directory with ```manage.py```:
+### Run coverage test at the directory with ```manage.py```:
 * ```python -m coverage erase```
 * ```python -m coverage run manage.py test citrus_home```
 * ```python -m coverage report```
