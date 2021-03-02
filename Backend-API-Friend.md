@@ -5,7 +5,7 @@
 ```
 {
     # type of item in the items
-    "type": "followers",      
+    "type": "follower",      
     # list of followers
     "items":[
         {
@@ -55,7 +55,7 @@
 ```
 {
     # type of item in the items
-    "type": "friends",      
+    "type": "friend",      
     # list of friends
     "items":[
         {
@@ -94,4 +94,33 @@
   * 404: invalid foreign id
   * 405: method not allowed
   * 400: author id and foreign author id are the same
+***
+#### ``/service/author/{AUTHOR_ID}/nonfollowers/``  to retrieve a list of authors who are not their followers or friends (requires logged in)
+- Request method: GET
+- example response:
+```
+{
+    # type of item in the items
+    "type": "nonfollower",      
+    # list of followers
+    "items":[
+        {
+            "type":"author",
+            "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+            "displayName":"Greg Johnson",
+            "github": "http://github.com/gjohnson"
+        },
+        {
+            "type":"author",
+            "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+            "displayName":"Lara Croft",
+            "github": "http://github.com/laracroft"
+        }
+    ]
+}
+```
+- response status code:
+  * 200: OK
+  * 404: no non-followers found 
+  * 405: method not allowed
 ***
