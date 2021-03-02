@@ -27,8 +27,11 @@
   * 200: OK
   * 404: no followers found or incorrect id of author
 ***
-#### ``/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}/``  to remove a follower, add a follower, or check if is follower (requires logged in)
+#### ``/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}/``  to remove a follower/friend, add a follower/friend, or check if is follower (requires logged in)
 - Request method: PUT, DELETE, GET
+- Note: 
+  * if {FOREIGN_AUTHOR_ID} already followed {AUTHOR_ID}, PUT will be equivalent to {AUTHOR_ID} befriend and follow {FOREIGN_AUTHOR_ID}
+  * if {AUTHOR_ID} and {FOREIGN_AUTHOR_ID} are friend, DELETE will be equivalent to {AUTHOR_ID} unfriend and unfollow {FOREIGN_AUTHOR_ID}   
 - example response:
 ```
 {
@@ -36,7 +39,10 @@
 }
 ```
 - response status code:
+  * 200: success, added as friends and followers
+  * 200: unfollow and unfriend success
   * 200: success
+  * 200: unfollow success
   * 404: author has no followers or incorrect id of author
   * 404: foreign id is not a follower
   * 404: invalid foreign id
@@ -72,8 +78,8 @@
   * 404: no followers found or incorrect id of author
   * 405: method not allowed
 ***
-#### ``/service/author/{AUTHOR_ID}/friends/{FOREIGN_AUTHOR_ID}/``  to remove a friend, or check if is friend (requires logged in)
-- Request method: DELETE, GET
+#### ``/service/author/{AUTHOR_ID}/friends/{FOREIGN_AUTHOR_ID}/``  to check if is friend (requires logged in)
+- Request method: GET
 - example response:
 ```
 {
