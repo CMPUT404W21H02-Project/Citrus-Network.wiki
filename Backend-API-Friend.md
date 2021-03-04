@@ -5,7 +5,7 @@
 ```
 {
     # type of item in the items
-    "type": "follower",      
+    "type": "followers",      
     # list of followers
     "items":[
         {
