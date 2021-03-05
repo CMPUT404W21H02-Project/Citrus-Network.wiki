@@ -1,5 +1,5 @@
 ## **Getting Non-Followers**
-#### ``/service/author/{AUTHOR_ID}/nonfollowers/``  to retrieve a list of users the logged in author may follow (requires authorization)
+#### ``/service/author/{AUTHOR_ID}/nonfollowers/``  to retrieve a list of users the author who is logged in may follow (requires authorization)
 - Request method: GET
 
 ```
