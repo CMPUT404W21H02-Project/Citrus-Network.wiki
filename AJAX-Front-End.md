@@ -121,7 +121,7 @@ function AddFollowerBack(url){
 
 ## **Deleting a friend <:-( **
 #### ``/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}/``  to remove a friend from a friend list (also removes friends from followers)
-### ``/service/author/{FOREIGN_AUTHOR_ID}/followers/{AUTHOR_ID}/`` to remove a friend from a friend list (also removes friends from followers)
+#### ``/service/author/{FOREIGN_AUTHOR_ID}/followers/{AUTHOR_ID}/`` to remove a friend from a friend list (also removes friends from followers)
 - Request method: PUT
 - !important: in this instance {AUTHOR_ID} is the author the logged in user is following and {FOREIGN_AUTHOR_ID} is the current logged in users id
 - !important: calls must be made to both url listed above
