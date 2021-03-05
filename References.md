@@ -3,3 +3,16 @@ Reference List:
 Django Testing Tutorial<br>
 [Youtube Link](https://www.youtube.com/watch?v=zUl-Tf-UEzw&list=PLbpAWbHbi5rMF2j5n6imm0enrSD9eQUaM&index=6)<br>
 Accessed: March.3/2021<br>
+
+Django Testing MDN<br>
+[MDN Link](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Testing)<br>
+Accessed: March.3/2021<br>
+
+Django Test Client<br>
+[Django Docs](https://docs.djangoproject.com/en/dev/topics/testing/tools/#the-test-client)<br>
+Accessed: March.3/2021<br>
+
+Reverse No Arguments Testing Error<br>
+[Stackoverflow by ImustAdmit](https://stackoverflow.com/questions/61757651/test-in-django-reverse-with-no-arguments-not-found)<br>
+Accessed: March.5/2021<br>
+
