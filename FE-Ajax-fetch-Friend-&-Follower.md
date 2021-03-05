@@ -3,6 +3,7 @@
 - Request method: GET
 
 ``
+
 function fetchJSON(url) {
 
             var request = new Request(url);
@@ -20,4 +21,5 @@ function fetchJSON(url) {
                 }
             });
         }
+
 ``
