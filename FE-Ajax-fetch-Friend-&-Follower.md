@@ -2,7 +2,7 @@
 #### ``/service/author/{AUTHOR_ID}/nonfollowers/``  to retrieve a list of users the logged in author may follow (requires authorization)
 - Request method: GET
 
-'''
+``
 function fetchJSON(url) {
             var request = new Request(url);
             return fetch(request).then((response) => {
@@ -13,4 +13,4 @@ function fetchJSON(url) {
                 }
             });
         }
-'''
+``
