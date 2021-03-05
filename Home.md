@@ -1,4 +1,4 @@
-## Welcome to the CMPUT404-project-socialdistribution wiki!
+## Welcome to the CMPUT404-project-socialdistribution wiki! 
 
 ### API Links:
 
@@ -9,3 +9,7 @@
 [Backend API Comment](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Backend-API-Comment)
 
 [Backend API Friend & Follower](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Backend-API-Friend)
+
+### AJAX:
+
+[FE Ajax Friend & Follower](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/
