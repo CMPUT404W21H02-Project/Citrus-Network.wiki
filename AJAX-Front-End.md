@@ -139,6 +139,32 @@ function remove(url){
             })
         }
 ```
+## **Getting All Friends a User Has**
+#### ``/service/author/{AUTHOR_ID}/friends/``  to retrieve a list of users the author who is logged in may follow (requires authorization)
+- Request method: GET
+```
+function getFriends() {
+    var uuid = "{{uuid}}";
+    var pre_url = "/service/author/"
+    var url = pre_url + uuid + "/friends/" 
+    fetchJSON(url).then((json) => { //another callback
+        try{
+            //https://www.geeksforgeeks.org/how-to-combine-multiple-elements-and-append-the-result-into-a-div-using-javascript/
+            for (var i = 0; i < json.items.length; i++) { 
+                // console.log(json.items[i].displayName)
+                // console.log(json.items[i].id)
+                $("#friends-select")
+                .append('<option value="'+ json.items[i].id +'">' + json.items[i].displayName + '</option>');
+                } 
+            }catch(err){
+                // console.log(uuid)
+                $("#friends-select") 
+                .append('<option value="public">Public</option>');
+            }
+        });
+}
+```
+
 ## **Update an existing post**
 #### ``/service/author/{AUTHOR_ID}/posts/{POST_ID}`` will update the existing post that the author made.(requires authorization)
 - Request method: PUT
