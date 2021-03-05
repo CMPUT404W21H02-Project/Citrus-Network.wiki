@@ -37,7 +37,7 @@ function fetchJSON(url) {
 ```
 
 
-## **Getting Followers**
+## **Getting Friends**
 #### ``/service/author/{AUTHOR_ID}/friends/`` to retrieve a json response containing users that are friends with the logged in user (both users are following each other)
 - Request method: GET
 
@@ -74,3 +74,4 @@ function fetchJSON(url) {
         }
 
 ```
+
