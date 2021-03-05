@@ -139,5 +139,78 @@ function remove(url){
             })
         }
 ```
+## **Update an existing post**
+#### ``/service/author/{AUTHOR_ID}/posts/{POST_ID}`` will update the existing post that the author made.(requires authorization)
+- Request method: PUT
+```
+function updatePost() {
+    var uuid = "{{ uuid }}";
+    var pre_url = "/service/author/";
+    var url = pre_url + uuid + "/posts/";
+    url += "{{ post_id }}/";
+    var title = document.getElementById("title-name").value;
+    var content = document.getElementById("post-textarea").value;
+    if (title === ""){
+        alert("Don't submit an empty post");
+        return false;
+    }
+    var visibility = document.getElementById("post-visibility").value;
+    var markdown;
+    if(document.getElementById('btnradio1').checked){
+        markdown = document.getElementById('btnradio1').value;
+    }
+    if(document.getElementById('btnradio2').checked){
+        markdown = document.getElementById('btnradio2').value;
+    }
+    markdown = "false";
+    var shared = document.getElementById("friends-select").value;
+    var categories_field = $("#categories");
+    var categories;
+    if (categories_field.is(":hidden")){
+        categories = "";
+    } else {
+        categories = document.getElementById('categories').value;
+    }
 
+    var mJson = {
+            title: title,
+            description: "mock desc",
+            categories: categories,
+            content: content,
+            origin: window.location.origin,
+            visibility: visibility,
+            shared_with: shared,
+    };
+    $.ajax({
+        type: 'PUT',
+        url: url,
+        dataType: "json",
+        contentType: "application/json",
+        data: JSON.stringify(mJson),
+        success: function(result) {
+            location.reload();
+        }
+    });
+}
+```
+
+## **Delete existing post**
+#### ``/service/author/{AUTHOR_ID}/posts/{POST_ID}`` will delete the existing post that the author made.(requires authorization)
+- Request method: DELETE
+```
+function deletePost() {
+    var uuid = "{{ uuid }}";
+    var pre_url = "/service/author/";
+    var url = pre_url + uuid + "/posts/";
+    url += "{{ post_id }}/";
+    $.ajax({
+        type: 'DELETE',
+        url: url,
+        contentType: "application/json",
+        success: function(result) {
+            window.location.href = "{% url 'home_url'%}"
+        }
+    });
+}
+```
 
