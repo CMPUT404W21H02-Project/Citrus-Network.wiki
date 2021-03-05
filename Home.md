@@ -12,4 +12,4 @@
 
 ### AJAX:
 
-[FE Ajax Friend & Follower](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/FE---Friends-and-Followers-Ajax)
+[FE Ajax/fetch Friend & Follower](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/FE---Friends-and-Followers-Ajax)
