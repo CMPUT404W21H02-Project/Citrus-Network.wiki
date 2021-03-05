@@ -75,3 +75,26 @@ function fetchJSON(url) {
 
 ```
 
+## **Following user**
+#### ``"/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}/``  to follow a user/friend request a user
+- Request method: PUT
+-!important: in this instance {AUTHOR_ID} is the author the logged in user is following and {FOREIGN_AUTHOR_ID} is the current logged in users id
+
+```
+follow(url).done(function(response) {
+                console.log(response);
+            });
+
+function follow(url){
+            return $.ajax({
+                url: url,
+                type: 'PUT',
+                contentType: "application/json",
+                success: function(result) {
+                    console.log(result)
+                   
+                }
+            })
+        }
+'''
+
