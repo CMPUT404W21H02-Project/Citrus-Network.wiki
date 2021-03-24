@@ -56,13 +56,23 @@
 - example response:
 ```
 {
-    # ID of the Author
-    type: 
-    "id":"41f7b891-e535-44ef-a795-b15f1dbab035",
-    # the display name of the author
-    "displayName":"Lara Croft",
-    # HATEOS url for Github API
-    "github": "http://github.com/laracroft"
+    # type of item in the items
+    "type": "author",      
+    # list of followers
+    "items":[
+        {
+            "type":"author",
+            "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+            "displayName":"Greg Johnson",
+            "github": "http://github.com/gjohnson"
+        },
+        {
+            "type":"author",
+            "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+            "displayName":"Lara Croft",
+            "github": "http://github.com/laracroft"
+        }
+    ]
 }
 ```
 - response status code:
