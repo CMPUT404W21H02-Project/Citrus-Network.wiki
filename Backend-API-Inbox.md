@@ -98,3 +98,9 @@
   * 400: author not found
   * 405: method not allowed
 ***
+
+#### To get an author's inbox:
+- Note: You must be logged in as that specific author in order to get their inbox.
+
+- Request method: GET
+
