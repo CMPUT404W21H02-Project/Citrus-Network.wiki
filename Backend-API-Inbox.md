@@ -1,7 +1,7 @@
 # Inbox
 #### ``/service/author/{AUTHOR_ID}/inbox/`` For calls to Author's inbox through AUTHOR_ID 
 
-To send a Friend Request into an author's inbox:
+#### To send a Friend Request to an author's inbox:
 - Request method: POST
 - expected body:
 ```
@@ -37,7 +37,7 @@ To send a Friend Request into an author's inbox:
   * 405: method not allowed
 ***
 
-To send a Post that's been shared with the author:
+#### To send a Post that's been shared with the author:
 - Request method: POST
 - expected body:
 ```
@@ -72,7 +72,7 @@ To send a Post that's been shared with the author:
 ***
 
 
-To send a like to that authors inbox:
+#### To send a like to that authors inbox:
 
 - Request method: POST
 - expected body:
