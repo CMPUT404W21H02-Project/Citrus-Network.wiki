@@ -1,6 +1,7 @@
 # Inbox
-#### ``/service/author/{OBJECT_ID}/inbox/{ACTOR_ID}`` for actor_id to follow object_id and if applicable, befriend object_id
-- Note: if object_id already followed actor_id, sending this request will allow actor_id to follow and befriend with object_id 
+#### ``/service/author/{AUTHOR_ID}/inbox/`` For calls to Author's inbox through AUTHOR_ID 
+
+To send a Friend Request into an author's inbox:
 - Request method: POST
 - expected body:
 ```
@@ -33,5 +34,67 @@
 - response status code:
   * 200: Success
   * 304: actor id is already a follower 
+  * 405: method not allowed
+***
+
+To send a Post that's been shared with the author:
+- Request method: POST
+- expected body:
+```
+{
+    "type":"post",
+            "title":"A Friendly post title about a post about web dev",
+            "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/764efa883dda1e11db47671c4a3bbd9e"
+            "source":"http://lastplaceigotthisfrom.com/posts/yyyyy",
+            "origin":"http://whereitcamefrom.com/posts/zzzzz",
+            "description":"This post discusses stuff -- brief",
+            "contentType":"text/plain",
+            "content":"Are you even reading my posts Arjun?",
+            "author":{
+                  "type":"author",
+            	"id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+            	"host":"http://127.0.0.1:5454/",
+            	"displayName":"Lara Croft",
+            	"url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+            	"github": "http://github.com/laracroft"
+            },
+            "categories":["web","tutorial"],
+            "comments":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments"
+            "published":"2015-03-09T13:07:04+00:00",
+            "visibility":"FRIENDS",
+            "unlisted":false
+}
+```
+- response status code:
+  * 200: Success
+  * 400: author not found
+  * 405: method not allowed
+***
+
+
+To send a like to that authors inbox:
+
+- Request method: POST
+- expected body:
+```
+{
+     "@context": "https://www.citrusnetwork.herokuapp.com/service/author/<author_id>/view-post/<post_id>/",
+     "summary": "Lara Croft Likes your post",         
+     "type": "Like",
+     "author":{
+         "type":"author",
+         "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+         "host":"http://127.0.0.1:5454/",
+         "displayName":"Lara Croft",
+         "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+         "github":"http://github.com/laracroft"
+     },
+     "object":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/764efa883dda1e11db47671c4a3bbd9e"
+}
+   
+```
+- response status code:
+  * 200: Success
+  * 400: author not found
   * 405: method not allowed
 ***
