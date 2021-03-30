@@ -13,6 +13,8 @@
 
 [Backend API Friend & Follower](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Backend-API-Friend)
 
+[Backend API Inbox](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Backend-API-Inbox)
+
 ### AJAX:
 
 [AJAX-Front-End](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/AJAX-Front-End)
