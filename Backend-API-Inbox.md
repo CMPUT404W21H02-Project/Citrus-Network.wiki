@@ -1,7 +1,9 @@
-/service/author/{OBJECT_ID}/inbox/{ACTOR_ID} for actor_id to follow object_id and if applicable, befriend object_id
-Note: if object_id already followed actor_id, sending this request will allow actor_id to follow and befriend with object_id
-Request method: POST
-expected body:
+# Inbox
+#### ``/service/author/{OBJECT_ID}/inbox/{ACTOR_ID}`` for actor_id to follow object_id and if applicable, befriend object_id
+- Note: if object_id already followed actor_id, sending this request will allow actor_id to follow and befriend with object_id 
+- Request method: POST
+- expected body:
+```
 {
     "type": "Follow",      
     "summary":"Greg wants to follow Lara",
@@ -27,7 +29,9 @@ expected body:
         "github": "http://github.com/laracroft"
     }
 }
-response status code:
-200: Success
-304: actor id is already a follower
-405: method not allowed
+```
+- response status code:
+  * 200: Success
+  * 304: actor id is already a follower 
+  * 405: method not allowed
+***
