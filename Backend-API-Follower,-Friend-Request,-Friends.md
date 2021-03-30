@@ -124,7 +124,7 @@
   * 404: no non-followers found 
   * 405: method not allowed
 ***
-#### ``/service/author/{OBJECT_ID}/inbox/{ACTOR_ID}`` for actor_id to follow object_id and if applicable, befriend object_id
+#### ``/service/author/{OBJECT_ID}/inbox/`` for actor_id to follow object_id and if applicable, befriend object_id
 - Note: if object_id already followed actor_id, sending this request will allow actor_id to follow and befriend with object_id 
 - Request method: POST
 - expected body:
