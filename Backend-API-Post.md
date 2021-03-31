@@ -65,6 +65,40 @@
     "unlisted": "false"
 }
 ```
+### GET all Posts of an Author: localhost:8000/service/author/{author_id}/posts/
+- Request Method: GET
+- Example Response
+```
+{
+    "posts": [
+        {
+            "type": "post",
+            "title": "hello",
+            "id": "e2c7c5cd-af31-4ae6-8d8a-4fae37fb33f7",
+            "source": "localhost:8000/some_random_source",
+            "origin": "http://localhost:8000",
+            "description": "what's good ",
+            "contentType": "text/plain",
+            "content": "some random content",
+            "author": {
+                "type": "author",
+                "id": "21c18158-5fa3-45c4-b12b-bd0f5dd071d5",
+                "host": "http://localhost:8000/",
+                "displayName": "goatjames",
+                "url": "somerandomUrl for now",
+                "github": ""
+            },
+            "categories": [],
+            "count": 0,
+            "comments": [],
+            "published": "2021-03-30T07:30:32.559Z",
+            "visibility": "PUBLIC",
+            "unlisted": "false"
+        }
+    ]
+}
+```
+
 
 ### POST Requests:
 URL: ://service/author/{AUTHOR_ID}/posts/{POST_ID=null} will create the post for that author.
