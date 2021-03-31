@@ -92,7 +92,7 @@
   * 404: author has no friends or incorrect id of author
   * 404: foreign id is not a follower
   * 404: invalid foreign id
-  * 405: method not allowed
+  * 405: actor id is not in any existing sharing node. Contact admin server to add your node to our server
   * 400: author id and foreign author id are the same
 ***
 #### ``/service/author/{AUTHOR_ID}/nonfollowers/``  to retrieve a list of authors who are not their followers or friends (requires logged in)
