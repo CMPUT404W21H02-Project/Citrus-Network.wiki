@@ -36,7 +36,8 @@
 - response status code:
   * 200: Success
   * 304: actor id is already a follower 
-  * 405: method not allowed
+  * 405: actor id is not in any existing sharing node. Contact admin server to add your node to our server
+  * 404: Author Id doesn't exist
 ***
 
 #### To send a Post that's been shared with the author:
