@@ -1,7 +1,7 @@
 ## Welcome to the CMPUT404-project-socialdistribution wiki! 
 
 ### Notes:
-* API is meant to works for the sharing nodes/servers in our server's model.
+* API is meant to work with the sharing nodes/servers in our server's model.
 
 ### API Links:
 
