@@ -9,8 +9,6 @@
 
 [curl Commands](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/curl-Commands)
 
-[Coordinated Endpoints](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Coordinated-Endpoints)
-
 
 ### API Links:
 
