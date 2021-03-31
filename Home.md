@@ -1,7 +1,7 @@
 ## Welcome to the CMPUT404-project-socialdistribution wiki! 
 
-### UI Planning:
-[Wireframes](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/UI-Design)
+### Notes:
+* API is meant to works for the sharing nodes/servers in our server's model.
 
 ### API Links:
 
@@ -18,3 +18,6 @@
 ### AJAX:
 
 [AJAX-Front-End](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/AJAX-Front-End)
+
+### UI Planning:
+[Wireframes](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/UI-Design)
