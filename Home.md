@@ -3,6 +3,13 @@
 ### Notes:
 * API is meant to work with the sharing nodes/servers in our server's model.
 
+### Using Citrus Network:
+
+[Accounts & Authentication](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Accounts-and-Authentication)
+
+[curl Commands](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/curl-Commands)
+
+
 ### API Links:
 
 [Backend API Author & Admin](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Backend-API-Author-&-Admin)
