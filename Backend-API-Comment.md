@@ -1,6 +1,6 @@
 # Comment
 
-### `/service/author/{AUTHOR_ID}/posts/{POST_ID}/comments/` returns a list of all comments from that post with post_id and post a comment to that post with post_id
+### `/service/author/{AUTHOR_ID}/posts/{POST_ID}/comment/` returns a list of all comments from that post with post_id and post a comment to that post with post_id
 - Request Method: GET, POST
 - Example Response
 
