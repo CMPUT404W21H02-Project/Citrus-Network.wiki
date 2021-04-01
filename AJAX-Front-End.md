@@ -570,6 +570,7 @@ function getStream() {
 
 ## **Post a comment to a specific post**
 #### ``/service/author/{AUTHOR_ID}/view-post/{POST_ID}/comment/``  will create a comment
+- Note: AUTHOR_ID and POST_ID can be from remote servers. The back end will handle determining where the comment should go.
 - Request method: POST
 ```
 $.ajax({
@@ -587,6 +588,7 @@ $.ajax({
 
 ## **Get the comments of a specific post**
 #### ``/service/author/{AUTHOR_ID}/view-post/{POST_ID}/comment/``  will get the comments of the post
+- Note: AUTHOR_ID and POST_ID can be from remote servers. The back end will handle determining where the comment should go.
 - Request method: GET
 ```
 $.ajax({
@@ -614,7 +616,8 @@ $.ajax({
 ```
 
 ## **Get a post**
-#### ``/service/author/{AUTHOR_ID}/get-posts/{POST_ID}/``  will get the comments of the post
+#### ``/service/author/{AUTHOR_ID}/get-posts/{POST_ID}/``  will get the post
+- Note: AUTHOR_ID and POST_ID can be from remote servers. The back end will handle determining where the comment should go.
 - Request method: GET
 ```
 $.ajax({
