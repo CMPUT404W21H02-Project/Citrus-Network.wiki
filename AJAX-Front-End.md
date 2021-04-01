@@ -138,9 +138,65 @@ function remove(url){
                 }
             })
         }
+
+```
+## **Getting All Followers a User Has**
+#### ``/service/author/{AUTHOR_ID}/followers/``  to retrieve a list of users the author who is logged is following (requires authorization)
+- Request method: GET
+**HTML has been summarized**
+```
+        function getFollowers(friendsids) {
+            var uuid = "{{uuid}}";
+            var url = "/service/author/" + uuid + "/followers/" 
+           
+            fetchJSON(url).then((json) => { // another callback
+                var user_id;
+                console.log(json)
+                try{
+                    for (var i = 0; i < json.items.length; i++) { 
+                        let url = "{% url 'render_profile' %}" + json.items[i].id;
+                        //true if a follower id is also present in friends ids - false otherwise
+
+                        if ("host" in json.items[i]){
+                                if (json.items[i].host == citrus_network_swag_host || json.items[i].host == local_host){
+                                    follower_info_dict[json.items[i].id] = json.items[i].host
+                                    user_id = json.items[i].id
+                                }else if (json.items[i].host == team_18_host){
+                                    follower_info_dict[json.items[i].authorID] = json.items[i].host
+                                    user_id = json.items[i].authorID
+                                }else if (json.items[i].host == team_3_host){
+                                    follower_info_dict[json.items[i].id] = json.items[i].host
+                                    user_id = json.items[i].id
+                                }else{
+                                    console.log("host was neither team18, team3  or citrus")
+                                }
+                            }else{
+                                console.log("Host was not provided by someone")
+                            }
+
+                        console.log(follower_info_dict)
+
+                        if (friendsids.includes(json.items[i].id)){
+                            console.log(json.items[i]);
+                            $("#card_parent") 
+                                .append('<options> + json.items[i].displayName+'</options><options>ALREADY FOLLOWING</options>); 
+                        }else{
+                            $("#card_parent") 
+                                .append('<options> +json.items[i].displayName+ <options/> <options> + user_id + <options/>);
+                            } 
+                    } 
+                }catch(err){
+                        //if no one is requesting to be users friend
+                        $("#card_parent") 
+                        .append('<options>You Have No Friend Requests!</options>);
+                }
+            });
+        }
+
+
 ```
 ## **Getting All Friends a User Has**
-#### ``/service/author/{AUTHOR_ID}/friends/``  to retrieve a list of users the author who is logged in may follow (requires authorization)
+#### ``/service/author/{AUTHOR_ID}/friends/``  to retrieve a list of users the logged in user is friends with (requires authorization)
 - Request method: GET
 ```
 function getFriends() {
@@ -169,9 +225,8 @@ function getFriends() {
                   }else{
                          console.log("Host was not provided")
                   }
-
                 $("#friends-select")
-                .append('<option value="'+ json.items[i].id +'">' + json.items[i].displayName + '</option>');
+                .append('<option value="'+ user_id +'">' + json.items[i].displayName + '</option>');
                 } 
             }catch(err){
                 // console.log(uuid)
