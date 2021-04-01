@@ -24,3 +24,6 @@ Reverse No Arguments Testing Error<br>
 [Stackoverflow by ImustAdmit](https://stackoverflow.com/questions/61757651/test-in-django-reverse-with-no-arguments-not-found)<br>
 Accessed: March.5/2021<br>
 
+Fetch MDN <br>
+[MDN Link](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)<br>
+Accessed: March.5/2021<br>
