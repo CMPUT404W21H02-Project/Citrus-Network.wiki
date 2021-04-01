@@ -76,7 +76,7 @@ function fetchJSON(url) {
 ```
 
 ## **Following user**
-#### ``/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}/``  to follow a user/friend request a user
+#### ``/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}/``  to follow a LOCAL user/friend request a LOCAL user
 - Request method: PUT
 -!important: in this instance {AUTHOR_ID} is the author the logged in user is following and {FOREIGN_AUTHOR_ID} is the current logged in users id
 
@@ -99,9 +99,9 @@ function follow(url){
 ```
 
 ## **Following a user back**
-#### ``/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}/``  to follow a user/friend request a user back
+#### ``/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}/``  to follow back a LOCAL user/friend request a LOCAL user back
 - Request method: PUT
-- !important: in this instance {AUTHOR_ID} is the author the logged in user is following and {FOREIGN_AUTHOR_ID} is the current logged in users id
+- !important: in this instance {AUTHOR_ID} is the user being followed/friend requested and {FOREIGN_AUTHOR_ID} is the user who is sending the follow/friend request
 
 ```
 AddFollowerBack(url).done(function(response) {
@@ -120,8 +120,8 @@ function AddFollowerBack(url){
 ```
 
 ## **Deleting a friend <:-( **
-#### ``/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}/``  to remove a friend from a friend list (also removes friends from followers)
-#### ``/service/author/{FOREIGN_AUTHOR_ID}/followers/{AUTHOR_ID}/`` to remove a friend from a friend list (also removes friends from followers)
+#### ``/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}/``  to remove a LOCAL friend from a friend list (also removes friends from followers)
+#### ``/service/author/{FOREIGN_AUTHOR_ID}/followers/{AUTHOR_ID}/`` to remove a LOCAL friend from a friend list (also removes friends from followers)
 - Request method: PUT
 - !important: in this instance {AUTHOR_ID} is the author the logged in user is following and {FOREIGN_AUTHOR_ID} is the current logged in users id
 - !important: calls must be made to both url listed above
@@ -149,10 +149,27 @@ function getFriends() {
     var url = pre_url + uuid + "/friends/" 
     fetchJSON(url).then((json) => { //another callback
         try{
-            //https://www.geeksforgeeks.org/how-to-combine-multiple-elements-and-append-the-result-into-a-div-using-javascript/
+     
             for (var i = 0; i < json.items.length; i++) { 
-                // console.log(json.items[i].displayName)
-                // console.log(json.items[i].id)
+                 var user_id;
+                 console.log(json)
+                 if ("host" in json.items[i]){
+                      if (json.items[i].host == citrus_network_swag_host || json.items[i].host == local_host){
+                          follower_info_dict[json.items[i].id] = json.items[i].host
+                          user_id = json.items[i].id
+                      }else if (json.items[i].host == team_18_host){
+                          follower_info_dict[json.items[i].authorID] = json.items[i].host
+                          user_id = json.items[i].authorID
+                      }else if (json.items[i].host == team_3_host){
+                          follower_info_dict[json.items[i].id] = json.items[i].host
+                          user_id = json.items[i].id
+                      }else{
+                          console.log("host was neither team18, team3  or citrus")
+                      }
+                  }else{
+                         console.log("Host was not provided")
+                  }
+
                 $("#friends-select")
                 .append('<option value="'+ json.items[i].id +'">' + json.items[i].displayName + '</option>');
                 } 
