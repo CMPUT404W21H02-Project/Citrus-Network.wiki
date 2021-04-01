@@ -1,5 +1,7 @@
 ## Welcome to the CMPUT404-project-socialdistribution wiki! 
 
+[https://citrusnetwork.herokuapp.com/](https://citrusnetwork.herokuapp.com/)
+
 ### Notes:
 * API is meant to work with the sharing nodes/servers in our server's model.
 * We have coordinated with [Team3](https://github.com/CMPUT404W21-Team3/social-distribution) and [Team18](https://github.com/lida9/CMPUT404-project-socialdistribution) endpoints.
