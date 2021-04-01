@@ -22,7 +22,7 @@
 }
 ```
 
-### `//service/author/{author_id}/post/{post_id}/comments/{comment_id}/likes` - GET a list of likes from other authors on author_id’s post post_id comment comment_id
+### `service/author/{author_id}/post/{post_id}/comments/{comment_id}/likes` - GET a list of likes from other authors on author_id’s post post_id comment comment_id
 - Request Method: GET
 - Example Response
 ```
@@ -45,7 +45,7 @@
     ]
 }
 ```
-### `//service/author/{author_id}/liked` - GET list what public things author_id liked.
+### `service/author/{author_id}/liked` - GET list what public things author_id liked.
 - Request Method: GET
 - Example Response
 ```
