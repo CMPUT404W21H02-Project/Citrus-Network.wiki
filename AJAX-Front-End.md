@@ -617,7 +617,7 @@ $.ajax({
 
 ## **Get a post**
 #### ``/service/author/{AUTHOR_ID}/get-posts/{POST_ID}/``  will get the post
-- Note: AUTHOR_ID and POST_ID can be from remote servers. The back end will handle determining where the comment should go.
+- Note: AUTHOR_ID and POST_ID can be from remote servers. The back end will handle determining where the post is.
 - Request method: GET
 ```
 $.ajax({
