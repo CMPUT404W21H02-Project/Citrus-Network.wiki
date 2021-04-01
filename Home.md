@@ -12,6 +12,7 @@
 
 [curl Commands](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/curl-Commands)
 
+[Installation Instructions](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Installation)
 
 ### API Links:
 
