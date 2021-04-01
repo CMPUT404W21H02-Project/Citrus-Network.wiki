@@ -1,7 +1,7 @@
 # Comment
 
 ### `/service/author/{AUTHOR_ID}/posts/{POST_ID}/comment/` returns a list of all comments from that post with post_id and post a comment to that post with post_id
-- Request Method: GET, POST
+- Request Method: GET
 - Example Response
 
 ```
@@ -22,4 +22,13 @@
 }
 ```
 
+### `/service/author/{AUTHOR_ID}/posts/{POST_ID}/comment/` Post a comment to a specific authors post
+- Request Method: POST
+- Example Body
+
+```
+{
+     "comment": "Hello World!"
+}
+```
 
