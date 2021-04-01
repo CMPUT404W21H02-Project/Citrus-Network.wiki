@@ -140,10 +140,57 @@ function remove(url){
         }
 
 ```
-## **Getting All Followers a User Has**
+## **Getting All Nonfollowers a User Has (LOCAL AND REMOTE)**
+#### ``/service/author/{AUTHOR_ID}/nonfollowers/``  to retrieve a list of users the author who is logged is not friends with or are not following them to allow a user to follow/friend request them(requires authorization)
+- Request method: GET  
+- **HTML has been summarized**
+```
+
+        function getNonFollowers() {
+            var uuid = "{{uuid}}";
+            var url = "/service/author/"  + uuid + "/nonfollowers/" 
+            
+            fetchJSON(url).then((json) => { 
+                var user_id;
+                try{
+                    for (var i = 0; i < json.items.length; i++) { 
+                        //creating a dictionary associating each id with its host to control for slight differences in each API
+                        if ("host" in json.items[i]){
+                            if (json.items[i].host == citrus_network_swag_host || json.items[i].host == local_host){
+                                non_follower_info_dict[json.items[i].id] = json.items[i].host
+                                user_id = json.items[i].id
+                            }else if (json.items[i].host == team_18_host){
+                                non_follower_info_dict[json.items[i].authorID] = json.items[i].host
+                                user_id = json.items[i].authorID
+                            }else if (json.items[i].host == team_3_host){
+                                non_follower_info_dict[json.items[i].id] = json.items[i].host
+                                user_id = json.items[i].id
+                            }else{
+                                console.log("host is not an accepted node: " + json.items[i].host)
+                            }
+                        }else{
+                            console.log("Host was not provided")
+                        }
+                        let url = "{% url 'render_profile' %}" + user_id;
+                        $("#card_parent") 
+                        .append('<div class="card"><a class="card-link" href="' + url + '"><div class="card-header" id ="card_header">'+
+                                json.items[i].displayName+'</div></a><div class="card-body" id="card_body">'+
+                                '<button id="'+user_id+'" onClick="followNonFollower(this)">Follow</button>'+
+                                '</div></div>');
+                    } 
+                }catch(err){
+                        //if no list of people to follow - let user know they have followed everyone available
+                        $("#card_parent") 
+                        .append('<options>You Have Followed Everyone Available!</options>);
+                }
+            });
+        }
+
+```
+## **Getting All Followers a User Has (LOCAL AND REMOTE)**
 #### ``/service/author/{AUTHOR_ID}/followers/``  to retrieve a list of users the author who is logged is following (requires authorization)
-- Request method: GET
-**HTML has been summarized**
+- Request method: GET  
+- **HTML has been summarized**
 ```
         function getFollowers(friendsids) {
             var uuid = "{{uuid}}";
@@ -168,10 +215,10 @@ function remove(url){
                                     follower_info_dict[json.items[i].id] = json.items[i].host
                                     user_id = json.items[i].id
                                 }else{
-                                    console.log("host was neither team18, team3  or citrus")
+                                     console.log("host is not an accepted node: " + json.items[i].host)
                                 }
                             }else{
-                                console.log("Host was not provided by someone")
+                                console.log("Host was not provided")
                             }
 
                         console.log(follower_info_dict)
@@ -195,9 +242,10 @@ function remove(url){
 
 
 ```
-## **Getting All Friends a User Has**
+## **Getting All Friends a User Has (LOCAL AND REMOTE)**
 #### ``/service/author/{AUTHOR_ID}/friends/``  to retrieve a list of users the logged in user is friends with (requires authorization)
-- Request method: GET
+- Request method: GET  
+- **HTML has been summarized**
 ```
 function getFriends() {
     var uuid = "{{uuid}}";
@@ -220,7 +268,7 @@ function getFriends() {
                           follower_info_dict[json.items[i].id] = json.items[i].host
                           user_id = json.items[i].id
                       }else{
-                          console.log("host was neither team18, team3  or citrus")
+                           console.log("host is not an accepted node: " + json.items[i].host)
                       }
                   }else{
                          console.log("Host was not provided")
