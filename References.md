@@ -1,23 +1,23 @@
 # Reference List:
 
 Is_Active Django<br>
-[is_active link](https://stackoverflow.com/questions/48049247/how-to-set-is-active-false-in-django-usercreationform/48260550)
+[is_active link](https://stackoverflow.com/questions/48049247/how-to-set-is-active-false-in-django-usercreationform/48260550)<br>
 Accessed: March.30/2021<br>
 
 Convert Images to Base64<br>
-[Convert To Base64 Link](https://stackoverflow.com/questions/36280818/how-to-convert-file-to-base64-in-javascript)
+[Convert To Base64 Link](https://stackoverflow.com/questions/36280818/how-to-convert-file-to-base64-in-javascript)<br>
 Accessed: March.28/2021<br>
 
 Commonmark<br>
-[Commonmark Link](https://github.com/markedjs/marked)
+[Commonmark Link](https://github.com/markedjs/marked)<br>
 Accessed: March.27/2021<br>
 
 Commonmark<br>
-[Commonmark Link](https://github.com/markedjs/marked)
+[Commonmark Link](https://github.com/markedjs/marked)<br>
 Accessed: March.27/2021<br>
 
 DjangoForms<br>
-[Django Forms Link](https://stackoverflow.com/questions/22634696/how-to-render-django-form-differently-based-on-what-user-selects)
+[Django Forms Link](https://stackoverflow.com/questions/22634696/how-to-render-django-form-differently-based-on-what-user-selects)<br>
 Accessed: March.23/2021<br>
 
 AJAX MDN<br>
