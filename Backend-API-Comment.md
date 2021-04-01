@@ -22,7 +22,7 @@
 }
 ```
 
-### `/service/author/{AUTHOR_ID}/posts/{POST_ID}/comment/` Post a comment to a specific authors post
+### `/service/author/{AUTHOR_ID}/posts/{POST_ID}/comment/` Post a comment to a specific post. AUTHOR_ID will be the author id of the comment.
 - Request Method: POST
 - Example Body
 
