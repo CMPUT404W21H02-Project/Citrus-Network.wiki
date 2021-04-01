@@ -98,8 +98,8 @@ function follow(url){
         }
 ```
 
-## **Following a user back**
-#### ``/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}/``  to follow back a LOCAL user/friend request a LOCAL user back
+## **Following a LOCAL user**
+#### ``/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}/``  to follow back a LOCAL user/friend request a LOCAL user 
 - Request method: PUT
 - !important: in this instance {AUTHOR_ID} is the user being followed/friend requested and {FOREIGN_AUTHOR_ID} is the user who is sending the follow/friend request
 
@@ -117,6 +117,8 @@ function AddFollowerBack(url){
                     console.log(result)
                 }})
         }
+
+
 ```
 
 ## **Deleting a friend <:-( **
