@@ -124,3 +124,24 @@
   * 404: no non-followers found 
   * 405: method not allowed
 ***
+
+#### ``/service/author/{AUTHOR_ID}/follower_remote_18/{FOREIGN_AUTHOR_ID}/{TEAM_18_HOST}``  To Follow a team 18 user 
+- Request method: GET
+
+```
+if request.method == 'GET':
+        url = team_18_host + "service/author/" + str(author_id) + "/inbox/"
+        body = { "type": "follow", "new_follower_ID": foreign_author_id} 
+        response = requests.post(url, data = body)
+        result = response.json()
+        response = JsonResponse({"message from team 18's response": result})
+        response.status_code = 200
+        return response
+```
+
+- example response:
+     **taken from  https://app.swaggerhub.com/apis-docs/lida9/SocialDistribution/1.0.0-oas3#/**
+     * 200 message: success
+     * 404 message: Unable to find author/foreign author
+
+
