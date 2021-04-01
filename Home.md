@@ -32,6 +32,8 @@
 
 [Backend API Like](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Like-API)
 
+[Backend Public Posts](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Backend-Public-Post-API)
+
 ### AJAX:
 
 [AJAX-Front-End](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/AJAX-Front-End)
