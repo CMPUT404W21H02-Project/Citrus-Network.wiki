@@ -6,7 +6,7 @@
 
 ### Using Citrus Network:
 
-[Account Credentials & Authentication](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Login-and-Authentication)
+[Account Credentials & Authentication](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Account-Credentials-&-Authentication)
 
 [curl Commands](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/curl-Commands)
 
