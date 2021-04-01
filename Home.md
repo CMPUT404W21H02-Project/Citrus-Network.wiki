@@ -14,6 +14,10 @@
 
 [Installation Instructions](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Installation)
 
+[Running Tests](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Test)
+
+[Tool Usage](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Tool-Usage)
+
 ### API Links:
 
 [Backend API Author & Admin](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Backend-API-Author-&-Admin)
