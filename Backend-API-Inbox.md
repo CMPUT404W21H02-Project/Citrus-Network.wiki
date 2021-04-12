@@ -129,7 +129,9 @@
          "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
          "github":"http://github.com/laracroft"
      },
-     "object":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/764efa883dda1e11db47671c4a3bbd9e"
+     "object":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/764efa883dda1e11db47671c4a3bbd9e",
+     "postID":"764efa883dda1e11db47671c4a3bbd9e",
+     "commentID":"764efa883dda1e11db47671c4a3bbd9f"
 }
    
 ```
