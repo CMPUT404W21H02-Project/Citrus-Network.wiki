@@ -39,6 +39,43 @@
   * 405: actor id is not in any existing sharing node. Contact admin server to add your node to our server
   * 404: Author Id doesn't exist
 ***
+#### To send a Unfriend/Unfollow Request to an author's inbox:
+- Request method: POST
+- expected body:
+```
+{
+    "type": "Unfollow",      
+    "summary":"Greg wants to follow Lara",
+    "actor":{
+        "type":"author",
+        "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+        "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+        "host":"http://127.0.0.1:5454/",
+        "displayName":"Greg Johnson",
+        "github": "http://github.com/gjohnson"
+    },
+    "object":{
+        "type":"author",
+        # ID of the Author
+        "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+        # the home host of the author
+        "host":"http://127.0.0.1:5454/",
+        # the display name of the author
+        "displayName":"Lara Croft",
+        # url to the authors profile
+        "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+        # HATEOS url for Github API
+        "github": "http://github.com/laracroft"
+    }
+}
+```
+- response status code:
+  * 200: Success
+  * 304: actor id is not a follower 
+  * 405: actor id is not in any existing sharing node. Contact admin server to add your node to our server
+  * 404: Author Id doesn't exist
+***
+
 
 #### To send a Post that's been shared with the author:
 - Request method: POST
