@@ -39,13 +39,13 @@
   * 405: actor id is not in any existing sharing node. Contact admin server to add your node to our server
   * 404: Author Id doesn't exist
 ***
-#### To send a Unfriend/Unfollow Request to an author's inbox:
+#### To send an Unfriend/Unfollow Request to an author's inbox:
 - Request method: POST
 - expected body:
 ```
 {
     "type": "Unfollow",      
-    "summary":"Greg wants to follow Lara",
+    "summary":"Greg wants to unfollow Lara",
     "actor":{
         "type":"author",
         "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
