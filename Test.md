@@ -3,7 +3,7 @@
 ### Install requirements:
 * ```pip install -r requirements.txt```
 
-### change directory to where has ```manage.py```
+### change directory to the location containing the file ```manage.py```
 
 ### Initial set up:
 * ```python manage.py makemigrations```
