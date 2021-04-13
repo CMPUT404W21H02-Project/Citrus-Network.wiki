@@ -1,2 +1,2 @@
-Citrux Network: Join the citrusy movement and take control of your own data!  
+Citrus Network: Join the citrusy movement and take control of your own data!  
 Copyright (C) 2021 Alex Bali, Joe Ha, Kyle Fujishige, Leah Copeland, Nhan Nguyen
