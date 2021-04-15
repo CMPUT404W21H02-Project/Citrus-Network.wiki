@@ -10,5 +10,6 @@ pip install -r requirements.txt
 python manage.py makemigrations citrus_home
 python manage.py migrate
 python manage.py createsuperuser
+python manage.py collectstatic
 python manage.py runserver
 ```
