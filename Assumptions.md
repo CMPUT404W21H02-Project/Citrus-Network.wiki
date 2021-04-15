@@ -12,8 +12,12 @@ this post will go to the receiving authors inbox, and is sent to all friend via 
 # As an author, I can re-share other author’s friend posts to my friends
 this post will go to the receiving authors inbox
 
-As an author, I want to delete my own public posts.
-As an author, I want to befriend local authors
+# As an author, I want to post posts to my “stream”
+"home" is your "stream"
+
+# As an author, I want to befriend local authors
+
+
 As an author, I want to befriend remote authors
 As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]
 As an author, when someone sends me a friends only-post I want to see the likes.
