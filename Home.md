@@ -5,6 +5,7 @@
 ### Notes:
 * API is meant to work with the sharing nodes/servers in our server's model.
 * We have coordinated with [Team3](https://github.com/CMPUT404W21-Team3/social-distribution) and [Team18](https://github.com/lida9/CMPUT404-project-socialdistribution) endpoints.
+* This [Assumptions](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Assumptions) clarifies some of our assumptions with following/befriend remote authors 
 
 ### Using Citrus Network:
 
