@@ -43,3 +43,6 @@
 
 ### References:
 [References](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/References)
+
+### Assumptions:
+[Assumptions](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Assumptions)
