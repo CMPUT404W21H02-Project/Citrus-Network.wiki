@@ -17,29 +17,23 @@ this post will go to the receiving authors inbox
 
 # As an author, I want to befriend local authors
 
+# As an author, I want to befriend remote authors
 
-As an author, I want to befriend remote authors
-As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]
-As an author, when someone sends me a friends only-post I want to see the likes.
-As an author, comments on friend posts are private only to me the original author.
-As an author, I want un-befriend local and remote authors
-As an author, I want to be able to use my web-browser to manage my profile
-As an author, I want to be able to use my web-browser to manage/author my posts
-As a server admin, I want to be able add, modify, and remove authors.
-As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server
-As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
-As a server admin, I want a restful interface for most operations
-As an author, other authors cannot modify my public post
-As an author, other authors cannot modify my shared to friends post.
-As an author, I want to comment on posts that I can access
-As an author, I want to like posts that I can access
-As an author, my server will know about my friends
-As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
-As an author, I want to know if I have friend requests.
-As an author I should be able to browse the public posts of everyone
-As a server admin, I want to be able to add nodes to share with
-As a server admin, I want to be able to remove nodes and stop sharing with them.
-As a server admin, I can limit nodes connecting to me via authentication.
-As a server admin, node to node connections can be authenticated with HTTP Basic Auth
-As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
-As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
+# As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]
+this will go to the receiving friends inbox
+
+# As an author, comments on friend posts are private only to me the original author.
+we did not do this because then comments would not be able 
+
+# As an author, I want un-befriend local and remote authors
+unbefriending local authors will results in removing each other from friends table and removing each other from followers table. 
+Unbefriending remote authors will result in removing the remote author from our local authors friends table and removing the remote author from our local authors followers table.
+
+# As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
+when following someone is analogous to a pending friend request. This follow/friend request is considered accepted when the author who received the friend request follow back/ accepts the friend request.
+
+# As an author, I want to know if I have friend requests.
+friend request can be seen in the "followers" page
+
+# As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
+unlisted posts show up on an authors stream, so that author can retrieve and distribute (share) thank URI. If this URI is shared with another author, they can view this post independent of their relationship to the author who made the post.
