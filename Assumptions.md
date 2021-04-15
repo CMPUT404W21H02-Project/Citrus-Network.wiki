@@ -16,8 +16,10 @@ this post will go to the receiving authors inbox
 "home" is your "stream"
 
 # As an author, I want to befriend local authors
+Befriending includes following and receiving a follow back
 
 # As an author, I want to befriend remote authors
+Befriending includes following and receiving a follow back
 
 # As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]
 this will go to the receiving friends inbox
@@ -26,8 +28,7 @@ this will go to the receiving friends inbox
 we did not do this because then comments would not be able 
 
 # As an author, I want un-befriend local and remote authors
-unbefriending local authors will results in removing each other from friends table and removing each other from followers table. 
-Unbefriending remote authors will result in removing the remote author from our local authors friends table and removing the remote author from our local authors followers table.
+unbefriending local authors will results in removing each other from friends table and removing each other from followers table. Unbefriending remote authors will result in removing the remote author from our local authors friends table and removing the remote author from our local authors followers table.
 
 # As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
 when following someone is analogous to a pending friend request. This follow/friend request is considered accepted when the author who received the friend request follow back/ accepts the friend request.
