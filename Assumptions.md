@@ -1,3 +1,6 @@
+### As a server admin, [all node user stories]
+Can add/remove a new nodes from the admin panel.
+
 ### As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server
 Server admin checks "Active" in Users, in order for users to be approved on citrus network.
 
