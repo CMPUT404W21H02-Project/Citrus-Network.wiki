@@ -19,6 +19,9 @@
 
 [Tool Usage](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Tool-Usage)
 
+### Assumptions:
+[Assumptions](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Assumptions)
+
 ### API Links:
 
 [Backend API Author & Admin](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Backend-API-Author-&-Admin)
@@ -44,6 +47,3 @@
 
 ### References:
 [References](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/References)
-
-### Assumptions:
-[Assumptions](https://github.com/CMPUT404W21H02-Project/CMPUT404-project-socialdistribution/wiki/Assumptions)
