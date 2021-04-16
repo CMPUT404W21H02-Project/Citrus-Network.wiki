@@ -1,3 +1,5 @@
+### As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server
+Server admin checks "Active" in Users, in order for users to be approved on citrus network.
 
 ### As an author, posts I create can link to images.
 this can be achieved by posting the image link in markdown
