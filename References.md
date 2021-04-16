@@ -1,5 +1,9 @@
 # Reference List:
 
+CollectStaticFiles<br>
+[CollectStatic](https://stackoverflow.com/questions/63953605/should-i-commit-static-files-into-git-repo-with-django-project#:~:text=Yes%2C%20normally%20we%20commit%20static,used%20only%20in%20PROD%20server)<br>
+Accessed: April.16/2021<br>
+
 Is_Active Django<br>
 [is_active link](https://stackoverflow.com/questions/48049247/how-to-set-is-active-false-in-django-usercreationform/48260550)<br>
 Accessed: March.30/2021<br>
@@ -7,10 +11,6 @@ Accessed: March.30/2021<br>
 Convert Images to Base64<br>
 [Convert To Base64 Link](https://stackoverflow.com/questions/36280818/how-to-convert-file-to-base64-in-javascript)<br>
 Accessed: March.28/2021<br>
-
-Commonmark<br>
-[Commonmark Link](https://github.com/markedjs/marked)<br>
-Accessed: March.27/2021<br>
 
 Commonmark<br>
 [Commonmark Link](https://github.com/markedjs/marked)<br>
