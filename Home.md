@@ -2,6 +2,8 @@
 
 [https://citrusnetwork.herokuapp.com/](https://citrusnetwork.herokuapp.com/)
 
+[Promo Video](https://www.youtube.com/watch?v=oQ2qlLydUJ4)
+
 ### Notes:
 * API is meant to work with the sharing nodes/servers in our server's model.
 * We have coordinated with [Team3](https://github.com/CMPUT404W21-Team3/social-distribution) and [Team18](https://github.com/lida9/CMPUT404-project-socialdistribution) endpoints. **We are fully connected to team 18 and partially connected to team 3.**
