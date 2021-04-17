@@ -2,7 +2,6 @@
 
 [https://citrusnetwork.herokuapp.com/](https://citrusnetwork.herokuapp.com/)
 
-![](https://www.youtube.com/watch?v=oQ2qlLydUJ4)
 [Promo Video](https://www.youtube.com/watch?v=oQ2qlLydUJ4)
 
 ### Notes:
